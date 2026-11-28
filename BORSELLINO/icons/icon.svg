@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F766E"/>
+      <stop offset="55%" stop-color="#0D9488"/>
+      <stop offset="100%" stop-color="#14B8A6"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.98"/>
+      <stop offset="100%" stop-color="#E6FFFA" stop-opacity="0.94"/>
+    </linearGradient>
+    <linearGradient id="coin" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FDE047"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <!-- Subtle background ring -->
+  <circle cx="395" cy="118" r="110" fill="#FFFFFF" fill-opacity="0.08"/>
+  <circle cx="115" cy="405" r="95" fill="#042F2E" fill-opacity="0.12"/>
+  <!-- Wallet top flap -->
+  <path d="M126 178 C126 146 152 122 184 122 L336 122 C358 122 376 140 376 162 L376 184 L126 184 Z" fill="#CCFBF1" fill-opacity="0.72"/>
+  <!-- Wallet body -->
+  <rect x="108" y="164" width="296" height="224" rx="42" fill="url(#card)"/>
+  <!-- Wallet clasp pocket -->
+  <rect x="292" y="238" width="122" height="76" rx="28" fill="#0F766E"/>
+  <circle cx="332" cy="276" r="16" fill="url(#coin)"/>
+  <!-- Euro symbol detail inside wallet -->
+  <text x="196" y="308" font-family="-apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="112" font-weight="800" fill="#0F766E" text-anchor="middle">€</text>
+</svg>
